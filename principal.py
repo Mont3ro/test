@@ -1,4 +1,6 @@
 import os
+from saludo import saludo
+from despedida import despedida
 
 def limpiar_pantalla():
     os.system("cls")
@@ -12,9 +14,11 @@ def menu():
             opcion = int(input("Seleccione una opción: "))
             match opcion:
                 case 1:
-                    print("¡Hola! ¿Cómo estás?")
+                    limpiar_pantalla()
+                    print(saludo())
                 case 2:
-                    print("¡Adiós! Que tengas un buen día.")
+                    limpiar_pantalla()
+                    print(despedida())
                 case 3:
                     print("¡Hasta luego!")
                     break
@@ -22,6 +26,8 @@ def menu():
                     print("Opción no válida. Por favor, seleccione una opción del 1 al 3.")
         except ValueError:
             print("Error: Ingrese un número válido.")
+
+
 
 if __name__ == "__main__":
     limpiar_pantalla()
