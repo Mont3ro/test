@@ -1,0 +1,4 @@
+
+#ignorar carpetas de compilacion de python__pycache__/
+__pycache__/
+*.pyc
